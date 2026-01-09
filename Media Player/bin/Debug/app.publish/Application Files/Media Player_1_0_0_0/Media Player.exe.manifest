@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<asmv1:assembly xsi:schemaLocation="urn:schemas-microsoft-com:asm.v1 assembly.adaptive.xsd" manifestVersion="1.0" xmlns:asmv1="urn:schemas-microsoft-com:asm.v1" xmlns="urn:schemas-microsoft-com:asm.v2" xmlns:asmv2="urn:schemas-microsoft-com:asm.v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:co.v1="urn:schemas-microsoft-com:clickonce.v1" xmlns:asmv3="urn:schemas-microsoft-com:asm.v3" xmlns:dsig="http://www.w3.org/2000/09/xmldsig#" xmlns:co.v2="urn:schemas-microsoft-com:clickonce.v2">
+  <asmv1:assemblyIdentity name="Media Player.exe" version="1.0.0.0" publicKeyToken="436d82ebe90b4da2" language="neutral" processorArchitecture="msil" type="win32" />
+  <application />
+  <entryPoint>
+    <assemblyIdentity name="Media Player" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+    <commandLine file="Media Player.exe" parameters="" />
+  </entryPoint>
+  <trustInfo>
+    <security>
+      <applicationRequestMinimum>
+        <PermissionSet Unrestricted="true" ID="Custom" SameSite="site" />
+        <defaultAssemblyRequest permissionSetReference="Custom" />
+      </applicationRequestMinimum>
+      <requestedPrivileges xmlns="urn:schemas-microsoft-com:asm.v3">
+        <!--
+          UAC Manifest Options
+          If you want to change the Windows User Account Control level replace the
+          requestedExecutionLevel node with one of the following.
+
+        <requestedExecutionLevel  level="asInvoker" uiAccess="false" />
+        <requestedExecutionLevel  level="requireAdministrator" uiAccess="false" />
+        <requestedExecutionLevel  level="highestAvailable" uiAccess="false" />
+
+         If you want to utilize File and Registry Virtualization for backward
+         compatibility then delete the requestedExecutionLevel node.
+    -->
+        <requestedExecutionLevel level="asInvoker" uiAccess="false" />
+      </requestedPrivileges>
+    </security>
+  </trustInfo>
+  <dependency>
+    <dependentOS>
+      <osVersionInfo>
+        <os majorVersion="5" minorVersion="1" buildNumber="2600" servicePackMajor="0" />
+      </osVersionInfo>
+    </dependentOS>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="preRequisite" allowDelayedBinding="true">
+      <assemblyIdentity name="Microsoft.Windows.CommonLanguageRuntime" version="4.0.30319.0" />
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="AxInterop.WMPLib.dll" size="53760">
+      <assemblyIdentity name="AxInterop.WMPLib" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>ETrIvbOPA8QXgKCO9+XalW9Lt23vtYmgCctLIrTMKGc=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Interop.WMPLib.dll" size="330752">
+      <assemblyIdentity name="Interop.WMPLib" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>hzmmTUnqSwbiZ3qrfAAfM9/kEQilzl3w0XqEMPnEV1c=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <dependency>
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="Media Player.exe" size="12744">
+      <assemblyIdentity name="Media Player" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
+      <hash>
+        <dsig:Transforms>
+          <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+        </dsig:Transforms>
+        <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+        <dsig:DigestValue>u6Y0DQKWUzGyb/tkfSPNeIyEotx7mHlkGO9oi43rvAk=</dsig:DigestValue>
+      </hash>
+    </dependentAssembly>
+  </dependency>
+  <file name="Media Player.exe.config" size="189">
+    <hash>
+      <dsig:Transforms>
+        <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
+      </dsig:Transforms>
+      <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
+      <dsig:DigestValue>R+Wg8QGvQVHX8T0ta/qbhH1bXkqY0fRnS3wBV3J0bN8=</dsig:DigestValue>
+    </hash>
+  </file>
+<publisherIdentity name="CN=EESALAPTOP\M Eesa" issuerKeyHash="60d2f0c1e39916ea9c4c6f18b7806a9a4079bf52" /><Signature Id="StrongNameSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>rc/nxPipSNkjM5AQNTxPphOmUJhVEhVodFHHdWSamT0=</DigestValue></Reference></SignedInfo><SignatureValue>obFPbBoUmoPVJtZprKu7YP+voHDcP6CewZtNlqKEOZuiPwjX2HcWlvg3hjXxTuuIYwjsltIHjmHlvA/B3/c1w33NUFcrj38FH83XxKK1QIBKTxn4tje4nPSyf8H1Abx/Jb1n0e9LDpNtzikarqb1AJAu89fhygAgj+HA5sL41QE=</SignatureValue><KeyInfo Id="StrongNameKeyInfo"><KeyValue><RSAKeyValue><Modulus>0opcNL6id4jgnEvOwba5pD9np4bvfKfXopV0yEs+3U5D46dMzQwi8liog72q1zd1XRwsAQsZlOjgo5kEvikmwp5bAHSoc+JtwrrZWy38h9NUUKMCpuyFIcdoDNc6x/ATRhkhC/ZUQEVUXiib0UliciqCx9YURGXoxnuQEjOvXB0=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><msrel:RelData xmlns:msrel="http://schemas.microsoft.com/windows/rel/2005/reldata"><r:license xmlns:r="urn:mpeg:mpeg21:2003:01-REL-R-NS" xmlns:as="http://schemas.microsoft.com/windows/pki/2005/Authenticode"><r:grant><as:ManifestInformation Hash="3d999a6475c75174681512559850a613a64f3c3510903323d948a9f8c4e7cfad" Description="" Url=""><as:assemblyIdentity name="Media Player.exe" version="1.0.0.0" publicKeyToken="436d82ebe90b4da2" language="neutral" processorArchitecture="msil" type="win32" /></as:ManifestInformation><as:SignedBy /><as:AuthenticodePublisher><as:X509SubjectName>CN=EESALAPTOP\M Eesa</as:X509SubjectName></as:AuthenticodePublisher></r:grant><r:issuer><Signature Id="AuthenticodeSignature" xmlns="http://www.w3.org/2000/09/xmldsig#"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /><SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha256" /><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#" /></Transforms><DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" /><DigestValue>ZtPf/moEcnwO/9Yjwb2DGW+v/SA2Z2qg5GW8qsvVS1E=</DigestValue></Reference></SignedInfo><SignatureValue>XYb9/pyijv4EifV7LIB/oLy92pxas94O9Zb2CIEEiz+poC2Q4ZjuAKscZP+V/B3VzP8is0gCb0BN0H0hyYgzCd+1BJhBS9ZIFe83tN+JFCKdB0GGHeYnJRf9CFPqmd/jgXIh9k8aKKiR8kpwgNSP4AcfBLP81iK9OEAzwMOt2c0=</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>0opcNL6id4jgnEvOwba5pD9np4bvfKfXopV0yEs+3U5D46dMzQwi8liog72q1zd1XRwsAQsZlOjgo5kEvikmwp5bAHSoc+JtwrrZWy38h9NUUKMCpuyFIcdoDNc6x/ATRhkhC/ZUQEVUXiib0UliciqCx9YURGXoxnuQEjOvXB0=</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIB3TCCAUagAwIBAgIQbC/Dx801P5dCTu6NM+zBJTANBgkqhkiG9w0BAQsFADAtMSswKQYDVQQDHiIARQBFAFMAQQBMAEEAUABUAE8AUABcAE0AIABFAGUAcwBhMB4XDTI2MDEwOTE2MTEwNloXDTI3MDEwOTIyMTEwNlowLTErMCkGA1UEAx4iAEUARQBTAEEATABBAFAAVABPAFAAXABNACAARQBlAHMAYTCBnzANBgkqhkiG9w0BAQEFAAOBjQAwgYkCgYEA0opcNL6id4jgnEvOwba5pD9np4bvfKfXopV0yEs+3U5D46dMzQwi8liog72q1zd1XRwsAQsZlOjgo5kEvikmwp5bAHSoc+JtwrrZWy38h9NUUKMCpuyFIcdoDNc6x/ATRhkhC/ZUQEVUXiib0UliciqCx9YURGXoxnuQEjOvXB0CAwEAATANBgkqhkiG9w0BAQsFAAOBgQBw9XdG7qDeMf5xautLC9Fy9C2x460/9sVDY6aDcUcs+UareMUYHfntzdK9BNg8i9vEbnCg2HntZ7mIiuU3SC7408pvAPhjADnSQb4XeBmWEtN91vouRdCseOih1xqasdY4KtyuIsiev87rKfUFaHJ8DDeyj3fOLNqPcjvhUU/t+A==</X509Certificate></X509Data></KeyInfo></Signature></r:issuer></r:license></msrel:RelData></KeyInfo></Signature></asmv1:assembly>

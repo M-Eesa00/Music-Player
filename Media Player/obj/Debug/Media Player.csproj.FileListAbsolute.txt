@@ -1,0 +1,19 @@
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\bin\Debug\Media Player.exe.config
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\bin\Debug\Media Player.exe
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\bin\Debug\Media Player.pdb
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\bin\Debug\Interop.WMPLib.dll
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\bin\Debug\AxInterop.WMPLib.dll
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media Player.csproj.AssemblyReference.cache
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Interop.WMPLib.dll
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\AxInterop.WMPLib.dll
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media Player.csproj.ResolveComReference.cache
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media_Player.Form1.resources
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media_Player.Properties.Resources.resources
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media Player.csproj.GenerateResource.cache
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media Player.csproj.CoreCompileInputs.cache
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media Player.exe
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media Player.pdb
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\bin\Debug\Media Player.exe.manifest
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\bin\Debug\Media Player.application
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media Player.exe.manifest
+C:\Users\meesa\OneDrive\Desktop\Media Player\Media Player\obj\Debug\Media Player.application
